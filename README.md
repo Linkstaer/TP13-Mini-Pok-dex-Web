@@ -20,10 +20,11 @@ Pokédex web que consume la **PokéAPI** para buscar Pokémon por nombre o núme
 TP05-Mini-Pokedex-Web/
 ├── index.html              # Estructura de la Pokédex y modal de login
 ├── css/
-│   ├── cualquiera.css      # Estilos de la Pokédex
-│   └── auth.css            # Estilos del botón de entrenador y el modal
+│   └── cualquiera.css            # Estilos de la Pokédex, del botón de entrenador y el modal
 ├── js/
-│   └── app.js             # Búsqueda, navegación de Pokémon, Login, registro, token y favoritos
+│   ├── app.js             # Búsqueda, navegación de Pokémon
+│   └── auth.js            # Login, registro, token y favoritos
+Login, registro, token y favoritos
 ├── img/                    # Fondo de la Pokédex y pokebola
 └── server/
     ├── server.js           # Arranca el servidor
