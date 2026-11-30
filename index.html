@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./img/pokebola.webp">
+    <link rel="stylesheet" href="./css/cualquiera.css">
+    <script defer src="./js/app.js"></script>
+    <script defer src="./js/auth.js"></script>
+    <title>Pokédex</title>
+</head>
+<body>
+    <button class="trainer-btn" type="button">
+        <img src="./img/pokebola.webp" alt="">
+        <span class="trainer-btn__label">Entrenador</span>
+    </button>
+
+    <main>
+        <img src="./img/Pokedex.png" alt="pokedex" class="pokedex-bg"> 
+
+        <div class="pokedex__left">
+            <img src="#" alt="pokemon" class="pokemon__image" style="display: none;">
+            <h1 class="pokemon__data">
+                <span class="pokemon__number"></span> - <span class="pokemon__name">Cargando...</span>
+            </h1>
+        </div>
+
+        <div class="pokedex__right">
+            <div class="pokemon__extra-data">
+                <p>Tipo: <span class="pokemon__type"></span></p>
+                <p>Peso: <span class="pokemon__weight"></span> kg</p>
+                <p>Altura: <span class="pokemon__height"></span> m</p>
+            </div>
+        </div>
+
+        <form class="form">
+            <input 
+                type="search" 
+                class="input__search"
+                placeholder="Nombre o Número"
+                required
+            />
+        </form>
+         
+        <div class="buttons">
+            <button class="button btn-prev">Anterior &lt;</button>
+            <button class="button btn-next">&gt; Siguiente</button>
+        </div>
+    </main>
+
+    <div class="auth-modal">
+        <div class="auth-box">
+            <button class="auth-close" type="button" aria-label="Cerrar">×</button>
+
+            <div class="auth-login">
+                <div class="auth-screen">
+                    <h2 class="auth-title">Iniciar sesión</h2>
+                    <form class="auth-form">
+                        <input type="text" name="usuario" placeholder="Usuario" autocomplete="username" required>
+                        <input type="password" name="password" placeholder="Contraseña" autocomplete="current-password" required>
+                        <div class="auth-actions">
+                            <button class="button auth-submit" type="submit">Entrar</button>
+                        </div>
+                    </form>
+                    <p class="auth-msg"></p>
+                </div>
+                <p class="auth-switch">
+                    <span class="auth-switch__text">¿No tenés cuenta?</span>
+                    <button class="auth-switch__btn" type="button">Registrate</button>
+                </p>
+            </div>
+
+            <div class="auth-profile hidden">
+                <div class="auth-screen">
+                    <h2>Entrenador: <span class="profile-name"></span></h2>
+                    <p>Mis favoritos:</p>
+                    <ul class="fav-list"></ul>
+                    <p class="auth-msg"></p>
+                </div>
+                <div class="auth-actions">
+                    <button class="button btn-save-fav" type="button">★ Guardar actual</button>
+                    <button class="button btn-logout" type="button">Cerrar sesión</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
